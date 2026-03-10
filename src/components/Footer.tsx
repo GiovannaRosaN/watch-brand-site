@@ -23,9 +23,7 @@ const Footer = () => {
               {label: "Sofia Rodrigues Santana", href: "#"}
             ] },
             { title: "Tasks", links: [
-              {label: "GitHub", href: "https://github.com/GiovannaRosaN/watch-brand-site.git"}, 
-              {label: "Render", href: "link_do_render.com"}, 
-              {label: "Folder", href: "Link-do-canva-aqui.com"}
+              {label: "GitHub", href: "https://github.com/GiovannaRosaN/watch-brand-site.git"}
             ] },
             { title: "Support", links: [
               {label: "FAQ", href: "#"}, 
